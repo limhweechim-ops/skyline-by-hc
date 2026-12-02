@@ -67,6 +67,20 @@ export type Article = {
 
 const articleRegistry: Article[] = [
   {
+    slug: "leaving-room-for-a-home-to-grow",
+    title: "Leaving Room for a Home to Grow",
+    dek: "How the principle of 留白 can help developers design adaptable homes that make room for changing layouts, tastes and everyday life.",
+    date: "2 Dec 2026",
+    publishAt: "2026-12-02",
+    status: "published",
+    contentReady: true,
+    topic: "Development Strategy & Procurement",
+    read: "4 min",
+    thumbnail: "/images/articles/leaving-room-for-a-home-to-grow/white-garden-wall.webp",
+    thumbnailAlt: "White Chinese garden wall with a round lattice window, tree shadows and a cat in a low circular opening",
+    tags: ["adaptable homes", "residential design", "interior finishes", "maintainability", "留白"],
+  },
+  {
     slug: "who-pays-for-a-better-building",
     title: "Who Pays for a Better Building—and Who Benefits?",
     dek: "Green Mark Version 7 meets the residential developer’s spreadsheet: who pays for maintainability and energy savings, who benefits after handover, and what developers should decide before tender.",

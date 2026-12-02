@@ -9,6 +9,7 @@ const developmentPreviewMeta =
 
 const rootDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const articleSlugs = [
+  "leaving-room-for-a-home-to-grow",
   "why-they-still-want-to-build-here",
   "how-i-have-worked-with-ai",
   "the-smallest-risk-on-a-construction-project",
